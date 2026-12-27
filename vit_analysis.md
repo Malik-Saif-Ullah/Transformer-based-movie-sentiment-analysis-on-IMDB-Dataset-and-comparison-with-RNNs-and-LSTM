@@ -1,0 +1,3 @@
+The ViT, trained from scratch for 10 epochs, reached 84.8% test accuracy and a macro F1 of 0.848 with 105,546 parameters in 56 s. The easiest class was Sneaker at 98% correct. The hardest were Shirt at 58% correct, mostly mistaken for T shirt/top (19% of its images), and Pullover at 78% correct, mostly mistaken for Coat (10% of its images).
+
+The train minus validation accuracy gap was 4.3 points, so overfitting is mild, and validation loss kept falling, so more epochs could still help. Attention over patches has no built in sense of locality, so a ViT must learn from data what a convolution assumes, and small ViTs trained from scratch on small datasets are not expected to beat well tuned CNNs. This notebook trains no CNN, so it makes no claim about how the two compare.
