@@ -1,6 +1,6 @@
 # Transformer Sentiment Analysis on IMDB and a Basic Vision Transformer
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/Transformer_Sentiment_and_ViT/blob/main/notebooks/Transformer_Sentiment_and_ViT.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Malik-Saif-Ullah/Transformer-based-movie-sentiment-analysis-on-IMDB-Dataset-and-comparison-with-RNNs-and-LSTM/blob/main/notebooks/Transformer_Sentiment_and_ViT.ipynb)
 
 Work for **CSE848 Class Activity and Assignment 3**.
 
