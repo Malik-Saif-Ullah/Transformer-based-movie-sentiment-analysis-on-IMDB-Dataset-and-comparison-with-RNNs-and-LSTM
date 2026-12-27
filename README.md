@@ -2,7 +2,6 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Malik-Saif-Ullah/Transformer-based-movie-sentiment-analysis-on-IMDB-Dataset-and-comparison-with-RNNs-and-LSTM/blob/main/notebooks/Transformer_Sentiment_and_ViT.ipynb)
 
-**CSE848 Class Activity and Assignment 3.** Open the notebook in Colab with the badge above, or use this link: [Transformer_Sentiment_and_ViT.ipynb](https://colab.research.google.com/github/Malik-Saif-Ullah/Transformer-based-movie-sentiment-analysis-on-IMDB-Dataset-and-comparison-with-RNNs-and-LSTM/blob/main/notebooks/Transformer_Sentiment_and_ViT.ipynb)
 
 * **Part 1.** A one block Transformer classifies IMDB movie reviews as positive or negative and is compared with the SimpleRNN and LSTM from Assignment 2, on the same data split, with attention heatmaps and predictions on five unseen reviews.
 * **Part 2.** A basic Vision Transformer (ViT), trained from scratch with no pretrained weights, classifies Fashion MNIST images.
